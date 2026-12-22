@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Pipeline outputs & large geospatial files
+outputs/
+*.zarr/
+*.tif
+*.tiff
+*.gpkg
+*.nc
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,22 @@
+# Core numerical & xarray / Dask stack
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+xarray>=2023.6
+dask[distributed]>=2023.6
+matplotlib>=3.7
+
+# Geospatial & STAC data access
+pystac-client>=0.7
+planetary-computer>=1.0
+odc-stac>=0.3.9
+odc-geo>=0.4
+rioxarray>=0.15
+geopandas>=0.13
+shapely>=2.0
+pyproj>=3.5
+
+# Optional ML backend (method="random_forest") & Zarr storage
+scikit-learn>=1.3
+zarr>=2.16
+tqdm>=4.65
