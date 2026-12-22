@@ -6,10 +6,6 @@ Built as an upgrade from notebook prototypes to handle **large-area rasters** wi
 
 ---
 
-## Study Area Example: Tamil Nadu Cropland (Cauvery Delta)
-
-The example notebook targets **Papanasam, Thanjavur District, Tamil Nadu, India** (`[79.29, 10.89, 79.33, 10.93]`, EPSG:4326) during **`2023-10-01` to `2024-04-30`** — the **Northeast Monsoon / Samba–Thaladi paddy season**, where persistent cloud cover makes optical-only NDVI monitoring difficult while Sentinel-1 C-band SAR penetrates clouds every 12 days.
-
 ---
 
 ## Processing Pipeline
